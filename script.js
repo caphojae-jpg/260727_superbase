@@ -8,12 +8,12 @@ const CONFIG = {
   galleryCount: 8,
   accounts: {
     groom: [
-      { role: "신랑 이준서", bank: "국민은행", number: "123456-78-901234" },
-      { role: "신랑 아버지 이O명", bank: "신한은행", number: "110-987-654321" },
+      { role: "신랑 임빵떡", bank: "국민은행", number: "123456-78-901234" },
+      { role: "신랑 아버지 임O재", bank: "신한은행", number: "110-987-654321" },
     ],
     bride: [
-      { role: "신부 김서윤", bank: "농협은행", number: "352-1234-5678-90" },
-      { role: "신부 어머니 최O정", bank: "우리은행", number: "1002-345-678901" },
+      { role: "신부 김빵순", bank: "농협은행", number: "352-1234-5678-90" },
+      { role: "신부 어머니 이O순", bank: "우리은행", number: "1002-345-678901" },
     ],
   },
 };
@@ -257,7 +257,7 @@ function initLocationLinks() {
 function initShareButton() {
   document.getElementById("share-btn").addEventListener("click", async () => {
     const shareData = {
-      title: "이준서 ♥ 김서윤 결혼합니다",
+      title: "임빵떡 ♥ 김빵순 결혼합니다",
       text: "저희 두 사람의 결혼식에 초대합니다.",
       url: window.location.href,
     };
