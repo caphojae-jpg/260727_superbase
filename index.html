@@ -3,25 +3,204 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>260727 Superbase</title>
-  <meta name="description" content="260727 Superbase 프로젝트" />
+  <title>이준서 ♥ 김서윤 결혼합니다</title>
+  <meta name="description" content="이준서, 김서윤 두 사람의 결혼식에 소중한 분들을 초대합니다. 2026년 10월 17일 토요일 오후 1시, 더그랜드컨벤션웨딩홀." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="이준서 ♥ 김서윤 결혼합니다" />
+  <meta property="og:description" content="2026년 10월 17일 토요일 오후 1시, 더그랜드컨벤션웨딩홀에서 함께해 주세요." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A4%8D%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="header">
-    <div class="header-inner">
-      <h1 class="header-title">260727 Superbase</h1>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="hero" id="home">
+    <div class="hero-decoration" aria-hidden="true">
+      <svg viewBox="0 0 200 40" class="hero-flourish">
+        <path d="M0 20 C 40 0, 60 40, 100 20 S 160 0, 200 20" fill="none" stroke="currentColor" stroke-width="1" />
+      </svg>
     </div>
+    <p class="hero-eyebrow">WE ARE GETTING MARRIED</p>
+    <h1 class="hero-names">이준서 <span class="hero-amp">&amp;</span> 김서윤</h1>
+    <p class="hero-date">2026. 10. 17 SAT PM 1:00</p>
+    <p class="hero-venue">더그랜드컨벤션웨딩홀 3층 그랜드홀</p>
+    <a class="hero-scroll" href="#greeting" aria-label="다음 내용으로 스크롤">
+      <span aria-hidden="true">↓</span>
+    </a>
   </header>
 
-  <main class="main">
-    <section class="section">
-      <p>프로젝트를 시작해 주세요.</p>
+  <nav class="dot-nav" aria-label="섹션 바로가기">
+    <ul>
+      <li><a href="#greeting"><span>인사말</span></a></li>
+      <li><a href="#calendar"><span>예식 안내</span></a></li>
+      <li><a href="#gallery"><span>갤러리</span></a></li>
+      <li><a href="#location"><span>오시는 길</span></a></li>
+      <li><a href="#contact"><span>연락하기</span></a></li>
+      <li><a href="#gift"><span>마음 전하실 곳</span></a></li>
+      <li><a href="#guestbook"><span>방명록</span></a></li>
+    </ul>
+  </nav>
+
+  <main id="main">
+    <section id="greeting" class="section greeting-section">
+      <h2 class="section-title">초대합니다</h2>
+      <p class="greeting-text">
+        두 사람이 하나 되어 새로운 삶을 시작하려 합니다.<br />
+        저희 두 사람의 사랑의 결실을 소중한 분들과 함께 나누고 싶습니다.<br />
+        귀한 걸음 하시어 축복해 주시면 감사하겠습니다.
+      </p>
+      <div class="family-info">
+        <p class="family-line"><strong>이O명</strong> · <strong>박O희</strong>의 장남 <strong class="family-name">준서</strong></p>
+        <p class="family-and" aria-hidden="true">그리고</p>
+        <p class="family-line"><strong>김O수</strong> · <strong>최O정</strong>의 장녀 <strong class="family-name">서윤</strong></p>
+      </div>
+    </section>
+
+    <section id="calendar" class="section calendar-section">
+      <h2 class="section-title">예식 안내</h2>
+      <p class="section-subtitle">2026년 10월 17일 토요일 오후 1시</p>
+
+      <div class="calendar-wrap">
+        <table class="calendar" aria-label="2026년 10월 달력">
+          <caption>2026. 10</caption>
+          <thead>
+            <tr id="calendar-weekdays"></tr>
+          </thead>
+          <tbody id="calendar-body"></tbody>
+        </table>
+      </div>
+
+      <dl class="countdown" id="countdown" aria-live="polite">
+        <div class="countdown-item">
+          <dt>Days</dt>
+          <dd id="countdown-days">-</dd>
+        </div>
+        <div class="countdown-item">
+          <dt>Hours</dt>
+          <dd id="countdown-hours">-</dd>
+        </div>
+        <div class="countdown-item">
+          <dt>Minutes</dt>
+          <dd id="countdown-minutes">-</dd>
+        </div>
+        <div class="countdown-item">
+          <dt>Seconds</dt>
+          <dd id="countdown-seconds">-</dd>
+        </div>
+      </dl>
+      <p class="countdown-caption" id="countdown-caption"></p>
+    </section>
+
+    <section id="gallery" class="section gallery-section">
+      <h2 class="section-title">갤러리</h2>
+      <p class="section-subtitle">사진을 눌러 크게 볼 수 있어요</p>
+      <div class="gallery-grid" id="gallery-grid"></div>
+    </section>
+
+    <section id="location" class="section location-section">
+      <h2 class="section-title">오시는 길</h2>
+      <p class="venue-name">더그랜드컨벤션웨딩홀 3층 그랜드홀</p>
+      <p class="venue-address" id="venue-address">서울특별시 강남구 테헤란로 123</p>
+      <div class="location-actions">
+        <button type="button" class="btn btn-outline" id="copy-address-btn">주소 복사</button>
+        <a class="btn btn-outline" id="naver-map-link" href="#" target="_blank" rel="noopener noreferrer">네이버 지도</a>
+        <a class="btn btn-outline" id="kakao-map-link" href="#" target="_blank" rel="noopener noreferrer">카카오맵</a>
+      </div>
+
+      <ul class="transit-list">
+        <li><span class="transit-icon" aria-hidden="true">🚇</span><div><strong>지하철</strong><p>2호선 강남역 3번 출구 도보 5분</p></div></li>
+        <li><span class="transit-icon" aria-hidden="true">🚌</span><div><strong>버스</strong><p>간선 146, 401 · 지선 3412 - 그랜드웨딩홀 정류장 하차</p></div></li>
+        <li><span class="transit-icon" aria-hidden="true">🚗</span><div><strong>주차</strong><p>건물 지하 1~3층, 예식 하객 3시간 무료 주차</p></div></li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <h2 class="section-title">연락하기</h2>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <p class="contact-role">신랑측</p>
+          <ul>
+            <li><span>신랑 이준서</span><div class="contact-buttons"><a class="icon-btn" href="tel:010-1234-5678" aria-label="신랑에게 전화">📞</a><a class="icon-btn" href="sms:010-1234-5678" aria-label="신랑에게 문자">💬</a></div></li>
+            <li><span>아버지 이O명</span><div class="contact-buttons"><a class="icon-btn" href="tel:010-2345-6789" aria-label="신랑 아버지에게 전화">📞</a></div></li>
+            <li><span>어머니 박O희</span><div class="contact-buttons"><a class="icon-btn" href="tel:010-3456-7890" aria-label="신랑 어머니에게 전화">📞</a></div></li>
+          </ul>
+        </div>
+        <div class="contact-card">
+          <p class="contact-role">신부측</p>
+          <ul>
+            <li><span>신부 김서윤</span><div class="contact-buttons"><a class="icon-btn" href="tel:010-4567-8901" aria-label="신부에게 전화">📞</a><a class="icon-btn" href="sms:010-4567-8901" aria-label="신부에게 문자">💬</a></div></li>
+            <li><span>아버지 김O수</span><div class="contact-buttons"><a class="icon-btn" href="tel:010-5678-9012" aria-label="신부 아버지에게 전화">📞</a></div></li>
+            <li><span>어머니 최O정</span><div class="contact-buttons"><a class="icon-btn" href="tel:010-6789-0123" aria-label="신부 어머니에게 전화">📞</a></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="gift" class="section gift-section">
+      <h2 class="section-title">마음 전하실 곳</h2>
+      <p class="section-subtitle">참석이 어려우신 분들을 위해 계좌번호를 안내드립니다</p>
+
+      <div class="accordion" id="accordion-groom">
+        <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-groom">
+          신랑측 계좌번호
+        </button>
+        <div class="accordion-panel" id="panel-groom" hidden></div>
+      </div>
+
+      <div class="accordion" id="accordion-bride">
+        <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-bride">
+          신부측 계좌번호
+        </button>
+        <div class="accordion-panel" id="panel-bride" hidden></div>
+      </div>
+    </section>
+
+    <section id="guestbook" class="section guestbook-section">
+      <h2 class="section-title">방명록</h2>
+      <p class="section-subtitle">축하의 마음을 남겨주세요</p>
+
+      <form class="guestbook-form" id="guestbook-form" novalidate>
+        <div class="form-row">
+          <label for="guestbook-name">이름</label>
+          <input type="text" id="guestbook-name" name="name" maxlength="20" autocomplete="name" required />
+        </div>
+        <div class="form-row">
+          <label for="guestbook-message">축하 메시지</label>
+          <textarea id="guestbook-message" name="message" maxlength="300" rows="3" required></textarea>
+        </div>
+        <div class="honeypot" aria-hidden="true">
+          <label for="guestbook-website">웹사이트</label>
+          <input type="text" id="guestbook-website" name="website" tabindex="-1" autocomplete="off" />
+        </div>
+        <button type="submit" class="btn btn-accent" id="guestbook-submit">남기기</button>
+        <p class="form-error" id="guestbook-error" role="alert" hidden></p>
+      </form>
+
+      <p class="guestbook-status" id="guestbook-status">방명록을 불러오는 중...</p>
+      <ul class="guestbook-list" id="guestbook-list"></ul>
     </section>
   </main>
 
   <footer class="footer">
-    <p>&copy; 2026 260727 Superbase</p>
+    <p class="footer-names">이준서 &amp; 김서윤</p>
+    <button type="button" class="btn btn-accent" id="share-btn">청첩장 공유하기</button>
+    <p class="footer-copyright">&copy; 2026 이준서 &amp; 김서윤의 결혼식</p>
   </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <div class="lightbox-inner" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="닫기">✕</button>
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="이전 사진">‹</button>
+      <div class="lightbox-image" id="lightbox-image"></div>
+      <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="다음 사진">›</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
 </body>
 </html>
